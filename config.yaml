@@ -4,8 +4,15 @@ model:
 training:
   seed: 23
   epochs: 30
+  # batch_size 是每次更新使用的切块数。
   batch_size: 16
+  images_per_load: 4
   learning_rate: 0.001
+  weight_decay: 0.0001
+  background_weight: 0.1
+  val_fraction: 0.2
+  device: auto
+  amp: true
   output_dir: ./runs/
   num_workers: 0
 
@@ -14,5 +21,5 @@ dataset:
   images: images
   masks: masks_5cat
   image_size: [256, 256]
-  in_channels:
-  out_channels:
+  in_channels: 3
+  out_channels: 6
