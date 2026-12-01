@@ -17,7 +17,7 @@ training:
   num_workers: 0
 
 dataset:
-  root: D:\04_Datasets\06_RiSID\images
+  root: D:\04_Datasets\06_RiSID
   images: images
   masks: masks_5cat
   image_size: [256, 256]
