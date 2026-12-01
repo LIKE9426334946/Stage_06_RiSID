@@ -15,6 +15,7 @@
 ```powershell
 python -m pip install -r requirements.txt
 python -m train --model base01
+python -m train --root 数据集根目录位置
 ```
 
 指定 `--model base02` 可训练另一个已注册模型。`batch_size` 是每次参数更新使用的切块数量，`images_per_load` 是每次加载的原图数量。显存不足时可以调小 `batch_size`。

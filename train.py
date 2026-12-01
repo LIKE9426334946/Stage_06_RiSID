@@ -169,6 +169,7 @@ def main():
     parser = argparse.ArgumentParser(description="Train a semantic segmentation model on RiSID")
     parser.add_argument("--config", type=Path, default=Path(__file__).with_name("config.yaml"))
     parser.add_argument("--model", choices=sorted(MODEL_REGISTRY))
+    parser.add_argument("--root", type=Path)
     args = parser.parse_args()
 
     config_path = args.config.expanduser().resolve()
@@ -176,6 +177,8 @@ def main():
         config = yaml.safe_load(config_file)
     if args.model:
         config["model"]["name"] = args.model
+    if args.root:
+        config["dataset"]["root"] = args.root
     train(config, config_path.parent)
 
 
