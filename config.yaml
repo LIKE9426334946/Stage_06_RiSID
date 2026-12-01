@@ -1,0 +1,18 @@
+model:
+  name: base01
+
+training:
+  seed: 23
+  epochs: 30
+  batch_size: 16
+  learning_rate: 0.001
+  output_dir: ./runs/
+  num_workers: 0
+
+dataset:
+  root: D:\04_Datasets\06_RiSID\images
+  images: images
+  masks: masks_5cat
+  image_size: [256, 256]
+  in_channels:
+  out_channels:
