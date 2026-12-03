@@ -1,9 +1,13 @@
 from .base01 import BaseModel_01
 from .base02 import BaseModel_02
+from .base03 import BaseModel_03
+
 
 MODEL_REGISTRY = {
     "base01": BaseModel_01,
     "base02": BaseModel_02,
+    "base03": BaseModel_03,
+
 }
 
 
