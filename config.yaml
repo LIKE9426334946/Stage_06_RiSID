@@ -12,7 +12,7 @@ training:
   background_weight: 0.1
   val_fraction: 0.2
   device: auto
-  amp: true
+  amp: false
   output_dir: ./runs/
   num_workers: 0
 
